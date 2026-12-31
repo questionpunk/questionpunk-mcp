@@ -19,16 +19,17 @@ The server is hosted, so there is nothing to install. This repository holds the 
 
 ## What it can do
 
-- **Build studies.** Create a draft from a brief or a template, add, edit and reorder questions, and set display logic.
+- **Build studies.** Create a draft from a brief or a template, add, edit and reorder questions and sections, set display and skip logic, and add languages.
 - **Set up AI interviews.** Add an AI interviewer that asks follow-up questions by text or voice.
 - **Publish when you ask.** Publishing returns the link for participants and the link to the editor.
-- **Read results.** Get response counts, single responses, reports, cross-tabs, and exports to CSV, Excel or SPSS.
+- **Change a published study.** Edit questions and logic without a new link, set quotas and closing dates, save a version and go back to it.
+- **Read results.** Get response counts, single responses, reports, cross-tabs, scorecards, coded answers, and exports to CSV, Excel or SPSS.
 - **Test a live website.** AI personas try your tasks in a real browser, and the findings come back in the chat.
 - **Sync to Notion.** Send a survey's completed responses to a Notion database.
 
 See [all the tools](docs/tools.md) and the permission each one needs.
 
-It does not answer surveys as a participant, buy participant recruitment or add a language to a study.
+It does not answer surveys as a participant or buy participant recruitment.
 
 ## Connect
 
