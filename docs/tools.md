@@ -1,6 +1,6 @@
 # Tools
 
-The 134 tools a signed-in connection to `https://app.questionpunk.com/api/v1` is offered. Generated from the live [server card](https://www.questionpunk.com/.well-known/mcp/server-card.json), version 1.2.0. After sign-in, the server's own `tools/list` is the final word.
+The 137 tools a signed-in connection to `https://app.questionpunk.com/api/v1` is offered. Generated from the live [server card](https://www.questionpunk.com/.well-known/mcp/server-card.json), version 1.2.0. After sign-in, the server's own `tools/list` is the final word.
 
 **Permission** is what you approve on the consent screen. Some tools also need edit rights to the survey, and a few work only for its owner.
 
@@ -126,6 +126,7 @@ The 134 tools a signed-in connection to `https://app.questionpunk.com/api/v1` is
 | `responses_list` | List a survey's responses, oldest first, 35 per page, with optional filters. | `read`, `responses:read` |
 | `response_get_details` | Read every answer in one response. | `read`, `responses:read` |
 | `responses_get_counts` | Count a survey's responses. Without filters it counts everything, including AI and flagged responses. | `read`, `responses:read` |
+| `responses_get_drop_off` | Find the question most people quit at, and whether phones, browsers, countries or traffic sources finish less often. | `read`, `responses:read` |
 | `responses_wait` | Wait on the server, up to 12 seconds, until a survey has new responses. | `read`, `responses:read` |
 | `responses_export` | Get private download links for a survey's responses, as CSV, Excel or SPSS. | `read`, `responses:read` |
 | `report_get` | Read a survey's results: answer distributions and statistics for each question. Counts every response unless you filter. | `read`, `responses:read` |
@@ -133,6 +134,8 @@ The 134 tools a signed-in connection to `https://app.questionpunk.com/api/v1` is
 | `report_load_more_answers` | Page through one question's open-text answers. | `read`, `responses:read` |
 | `report_ai_analysis_history` | Read AI analyses already run in the QuestionPunk app for one question. | `read`, `responses:read` |
 | `responses_read` | Read responses as JSON so your assistant can analyze, summarize or code them itself. | `read`, `responses:read` |
+| `signup_sheet_get` | See who signed up for what on a sign-up sheet, the spots left and the waitlists. | `read`, `responses:read` |
+| `signup_waitlist_remove` | Take one person off a sign-up sheet's waitlist. | `read`, `write`, `responses:read` |
 | `report_options_from_results` | Rank the top answers to a question, to reuse as another question's choices. | `read`, `responses:read` |
 | `survey_insight_get` | Read the AI-written summary of a survey. | `read`, `responses:read` |
 | `question_insight_get` | Read the AI-written insight on one question. | `read`, `responses:read` |
